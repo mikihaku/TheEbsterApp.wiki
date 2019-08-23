@@ -30,7 +30,7 @@ You can ask two basic questions:
 
 _What is the nearest assignment deadline?_ or
 
-_What is the closes deadline?_ or
+_What is the closest deadline?_ or
 
 _What's the next assignment?_
 
