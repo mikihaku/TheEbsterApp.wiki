@@ -43,10 +43,6 @@ Dialogflow (formerly Api.ai, Speaktoit) is a Google-owned developer of human–c
 
 Voice and conversational interfaces created with Dialogflow works with a wide range of devices including phones, wearables, cars, speakers and other smart devices. It supports 14+ languages including Brazilian Portuguese, Chinese, English, Dutch, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish and Ukrainian. Dialogflow supports an array of services that are relevant to the entertainment and hospitality industries. Dialogflow also includes an analytics tool that can measure engagement or session metrics like usage patterns, latency issues, etc.
 
-**For this project I opted for DigitalOcean because the management system is more straightforward than Amazon or GCP, also the "pre-cooked" virtual machine images are more solid and include proper components.** 
-
-**Digital Ocean provides 50$ of credit for new users who register via a referral link or GitHub Student Pack. This is more than enough to submit the assignment.**
-
 **The configuration of the Dialogflow is done via a graphical user interface and requires no coding. However, any further integration will require some knowledge.** 
 
 ### Canvas & TimeEdit
