@@ -1,8 +1,10 @@
 ### Step 1. Opt-in the alpha testers
 
-Assistant apps are published as any other Play Store app before they are available to everyone. This is difficult and time-consuming. However, Google offers alpha and beta testing phases when some folks may be invited to review the app before it's published.
+Assistant apps are published as any other Play Store app before they are available to everyone. This is difficult and time-consuming. However, Google offers alpha and beta testing phases when some folks may be invited to review the app before it's published. 
 
-To enrol in alpha testers program, please follow this [link](https://assistant.google.com/services/a/uid/0000002288d92275?hl=en) and opt-in. To enrol successfully you will need to provide an email that is registered as a Google Account (a Gmail address for example).
+To enrol in alpha testers program, please, send me (via Slack chat of the group) the Google account email that you would like to use for testing. To enrol successfully you will need to provide an email that is registered as a Google Account (a Gmail address for example). Once I've added your email to the list of beta tester, please follow this [link](https://assistant.google.com/services/a/uid/0000002288d92275?hl=en) and opt-in.
+
+
 
 ### Step 2. Get Google Assistant
 
