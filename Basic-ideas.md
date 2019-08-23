@@ -1,4 +1,4 @@
-# What's the essence of this project?
+## What's the essence of this project?
 
 The main purpose of this project is to **a)** learn something new and **b)** have fun.
 
