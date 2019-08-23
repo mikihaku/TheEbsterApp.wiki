@@ -58,5 +58,6 @@ _That will be all_
 _I'm fine thanks_
 _Got everything I needed_
 
-Unfortunately, this is the furthest We can go with the limited integration options and time constraints for coding and testing.
- 
+Unfortunately, this is the furthest we can go with the limited integration options and time constraints for coding and testing.
+
+### Step 6. Provide some feedback on Slack channel
