@@ -6,7 +6,7 @@ The initial idea was to create an app that would feature some kind of hypish tec
 
 In its final shape, the app has three main components:
 
-* GCP based natural language processing engine __Dialogflow__ that is integrated into Google Assistant (also available of iOS).
+* GCP based natural language processing engine _Dialogflow_ that is integrated into Google Assistant (also available of iOS).
 * A webhook represented by a collection of the scripts hosted on DigitalOcean Cloud VPS (Virtual Private Server) provider
 * An integration with the Canvas API and workaround to access the data from the TimeEdit
 
