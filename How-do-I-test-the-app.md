@@ -29,7 +29,9 @@ You can ask two basic questions:
 ***
 
 _What is the nearest assignment deadline?_ or
+
 _What is the closes deadline?_ or
+
 _What's the next assignment?_
 
 You should get a response about the assignment (of all courses) that has the nearest deadline to the current date and time.
@@ -37,7 +39,9 @@ You should get a response about the assignment (of all courses) that has the nea
 ***
 
 _What is the next class?_ or
+
 _When do I go to school next time?_ or
+
 _When is the next session?_ 
 
 You should get a response about the class (of all courses) next to the current date and time.
@@ -45,8 +49,11 @@ You should get a response about the class (of all courses) next to the current d
 This question allows for the following clarifications (questions ):
 
 _Who is the teacher?_
+
 _Is it elective?_
+
 _In what classroom it's going to happen?_ or _What's the room number?_
+
 _Do I have any assignments for it?_ or _What about assignments?_
 
 ***
@@ -54,8 +61,11 @@ _Do I have any assignments for it?_ or _What about assignments?_
 You may end the conversation with something like:
 
 _No, thanks_
+
 _That will be all_
+
 _I'm fine thanks_
+
 _Got everything I needed_
 
 Unfortunately, this is the furthest we can go with the limited integration options and time constraints for coding and testing.
