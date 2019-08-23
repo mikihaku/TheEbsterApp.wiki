@@ -11,3 +11,5 @@ In its final shape, the app has three main components:
 * An integration with the Canvas API and workaround to access the data from the TimeEdit
 
 The app allows you to get information about the next class and the nearest assignment deadline by talking to the Google Assistant in a natural dialogue format.
+
+![App Workflow](https://cloud.google.com/dialogflow/docs/images/fulfillment-flow.svg)
