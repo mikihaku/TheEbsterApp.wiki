@@ -18,7 +18,7 @@ Use the account you used in Step 1 to login into the Assistant.
 
 ### Step 4. Launch the app using text or voice command (cooler)
 
-Say or type `Ok Google, let's talk to the Ebster app`. That should launch the app and you will see and hear greetings from the app.
+Say or type `Ok Google, Talk to The Student Helper`. That should launch the app and you will see and hear greetings from the app.
 
  
  
