@@ -61,3 +61,5 @@ _Got everything I needed_
 Unfortunately, this is the furthest we can go with the limited integration options and time constraints for coding and testing.
 
 ### Step 6. Provide some feedback on Slack channel
+
+The workspace on Slack is [ebsbusinessap-pd55586.slack.com](https://ebsbusinessap-pd55586.slack.com/home)
