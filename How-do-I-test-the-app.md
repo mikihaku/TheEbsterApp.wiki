@@ -46,7 +46,7 @@ _When is the next session?_
 
 You should get a response about the class (of all courses) next to the current date and time.
 
-This question allows for the following clarifications (questions ):
+This question allows for the following clarifications (questions):
 
 _Who is the teacher?_
 
