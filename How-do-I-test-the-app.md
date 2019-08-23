@@ -12,7 +12,7 @@ If you are not sure if you have Google Assistant on your phone or another device
 
 ### Step 3. Proceed with the setup of assistant
 
-Use the account you used in Step 1 to login int the Assistant.
+Use the account you used in Step 1 to login into the Assistant.
 
 ### Step 4. Launch the app using text or voice command (cooler)
 
