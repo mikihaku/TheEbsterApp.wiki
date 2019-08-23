@@ -49,6 +49,8 @@ _Is it elective?_
 _In what classroom it's going to happen?_ or _What's the room number?_
 _Do I have any assignments for it?_ or _What about assignments?_
 
+***
+
 You may end the conversation with something like:
 
 _No, thanks_
