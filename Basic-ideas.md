@@ -1,6 +1,6 @@
 # What's the essence of this project?
 
-The main purpose of this project is to a) learn something new and b) have fun.
+The main purpose of this project is to **a)** learn something new and **b)** have fun.
 
 The initial idea was to create an app that would feature some kind of hypish technology, be based on one (or more) of the services that we discussed in the class and do something useful, at least for our group.
 
