@@ -63,4 +63,4 @@ GitHub is an American company that provides hosting for software development ver
 
 GitHub offers plans for free, professional, and enterprise accounts. Free GitHub accounts are commonly used to host open-source projects. As of January 2019, GitHub offers unlimited private repositories to all plans, including free accounts. As of May 2019, GitHub reports having over 37 million users and more than 100 million repositories (including at least 28 million public repositories), making it the largest host of source code in the world.
 
-** I have connected my IDE to the GitHub as required and was trying to make several commits instead of one large.**
+**I have connected my IDE to the GitHub as required and was trying to make several commits instead of one large.**
