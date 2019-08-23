@@ -26,11 +26,15 @@ Since this is an app with AI (lol), you can be a bit flexible with the wording o
 
 You can ask two basic questions:
 
+***
+
 _What is the nearest assignment deadline?_ or
 _What is the closes deadline?_ or
 _What's the next assignment?_
 
 You should get a response about the assignment (of all courses) that has the nearest deadline to the current date and time.
+
+***
 
 _What is the next class?_ or
 _When do I go to school next time?_ or
