@@ -32,9 +32,11 @@ Estimated project duration - 14 days.
 The effort is estimated at 32 man-hours. 
 
 
-### Project Schedule
+### Project Decomposition
 
 **Work breakdown**
+
+
 
 ### Project resource
 
