@@ -7,7 +7,7 @@
 
 **Constraints**
 
-Must submit the project before 26. of August (internal constraint). 
+Must submit the project before 26th of August (internal constraint). 
 
 ### Project estimates
 
