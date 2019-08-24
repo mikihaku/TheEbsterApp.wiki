@@ -21,7 +21,7 @@ Bottom-up estimating. Bottom-up estimating involves the estimation of work at th
 
 **Cost, duration, effort estimates**
 
-Estimated project cost - 50$.
+Estimated project cost - 50$. Includes fees for cloud infrastructure, domain and other service fees. May be offset by various student programs or grants.
 
 Estimated project duration - 14 days. 
 
