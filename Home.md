@@ -8,3 +8,5 @@
 6. [What kind of tools were used](https://github.com/mikihaku/TheEbsterApp/wiki/What-kind-of-tools-were-used)
 7. [How do I test the app?](https://github.com/mikihaku/TheEbsterApp/wiki/How-do-I-test-the-app)
 8. [Other Q&A](https://github.com/mikihaku/TheEbsterApp/wiki/qNa)
+
+![Yoda](https://www.lemax.net/wp-content/uploads/2018/09/Much-to-learn-we-all-still-have-885x500.jpg)
