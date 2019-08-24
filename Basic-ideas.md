@@ -1,6 +1,6 @@
 ## What's the essence of this project?
 
-### Disclaimer: Since the project is very small, some project charter components like project budget, key stakeholders and risks were omitted.
+### Disclaimer: Since the project is very small and short, some project charter components like project budget, key stakeholders and risks were omitted.
 
 The main purpose of this project is to **a)** learn something new and **b)** have fun.
 
