@@ -4,7 +4,7 @@ Assistant apps are published as any other Play Store app before they are availab
 
 To enrol in alpha testers program, please, send me (via Slack chat of the group) the Google account email that you would like to use for testing. To enrol successfully you will need to provide an email that is registered as a Google Account (a Gmail address for example). Once I've added your email to the list of the alpha tester, please follow this [link](https://assistant.google.com/services/a/uid/0000002288d92275?hl=en) and opt-in.
 
-[Opt-in screen](https://drebster.greensun.eu/img/Tester-1.PNG)
+![Opt-in screen](https://drebster.greensun.eu/img/Tester-1.PNG)
 
 ### Step 2. Get Google Assistant
 
