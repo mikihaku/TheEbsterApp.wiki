@@ -2,7 +2,7 @@
 
 The Student Helper (former The Ebster App, former Dr.Ebster 🤣), 0.1-alpha, is build to showcase the availability of the platforms to create AI-enabled solutions for customer-business interactions. It is a standalone product (not a part of a bigger solution) that interacts with other systems via APIs.
 
-The objectives of the creation of this software (see [Project charter](https://github.com/mikihaku/TheEbsterApp/wiki/Basic-ideas)) are aligned with the goals of the course of [Business Applications of Technologies](Business Applications of Technologies) and aim to provide a demonstration of knowledge as well as to serve as an example.
+The objectives of the creation of this software (see [Project charter](https://github.com/mikihaku/TheEbsterApp/wiki/Basic-ideas)) are aligned with the goals of the course of [Business Applications of Technologies](https://ebs.instructure.com/courses/1696) and aim to provide a demonstration of knowledge as well as to serve as an example.
 
 ### References
 
