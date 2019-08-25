@@ -36,7 +36,7 @@ The effort is estimated at 32 man-hours.
 
 **Work breakdown**
 
-
+![WBS](https://drebster.greensun.eu/img/wiki/wbsPNG.PNG)
 
 ### Project resource
 
