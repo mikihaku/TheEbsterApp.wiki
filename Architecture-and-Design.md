@@ -4,4 +4,4 @@
 
 ### Class dependency diagram
 
-![Dependency Diagram](https://drebster.greensun.eu/img/wiki/UML.PNG)
+![Dependency Diagram](https://drebster.greensun.eu/img/wiki/UML.png)
